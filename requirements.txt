@@ -1,0 +1,32 @@
+# STOA Global Trading Agent — Dependencias
+# Python 3.9 compatible
+
+# IA
+anthropic>=0.43.0
+
+# Broker APIs
+alpaca-py>=0.29.0
+
+# Datos de mercado
+yfinance>=0.2.40
+requests>=2.31.0
+
+# Indicadores técnicos (NO pandas-ta — no compatible con Python 3.9)
+ta>=0.11.0
+
+# Data
+pandas>=1.5.0
+
+# Scheduler
+apscheduler>=3.10.4
+
+# Utilidades
+python-dotenv>=1.0.0
+pytz>=2024.1
+
+# Enhanced Data Enrichment (Update_V3)
+beautifulsoup4>=4.12.0   # insider activity scraping (OpenInsider)
+pytrends>=4.9.0          # Google Trends signals
+
+# IBKR (opcional — instalar solo si tienes cuenta IBKR)
+# ibapi>=10.19.2   # instalar manualmente desde interactivebrokers.com

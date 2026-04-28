@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(crontab -l)",
+      "Bash(launchctl list:*)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(ls *.py)",
+      "Bash(bash start.sh --restart)",
+      "Read(//Users/stoabot/Agents_STOA/**)",
+      "mcp__plugin_context-mode_context-mode__ctx_search",
+      "Bash(python -m pytest test_market_router.py -v)",
+      "Bash(ls -la /Users/stoabot/Agents_STOA/Stoa_trading_24/scoring* /Users/stoabot/Agents_STOA/Stoa_trading_24/*score*)",
+      "Bash(pkill -f \"main_scheduler.py\")"
+    ],
+    "additionalDirectories": [
+      "/Users/stoabot/Agents_STOA/Stoa_trading_24/logs"
+    ]
+  }
+}

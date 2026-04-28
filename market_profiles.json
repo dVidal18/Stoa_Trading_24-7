@@ -1,0 +1,403 @@
+{
+  "version": "1.0",
+  "updated": "2026-04-14",
+  "markets": {
+    "crypto": {
+      "scorer": "equity",
+      "default_threshold": 72,
+      "default_mode": "QUICK",
+      "max_hold_hours": 96,
+      "symbols": {
+        "BTC-USD": {
+          "threshold": 80,
+          "mode": "QUICK",
+          "active": false,
+          "last_pf": 16.121,
+          "last_wr": 0.402,
+          "last_exp": 0.0937,
+          "trades_total": 113,
+          "trades_live": 1
+        },
+        "ETH-USD": {
+          "threshold": 80,
+          "mode": "QUICK",
+          "active": false,
+          "last_pf": 4.79,
+          "last_wr": 0.449,
+          "last_exp": 0.1478,
+          "trades_total": 163,
+          "trades_live": 2
+        },
+        "SOL-USD": {
+          "threshold": 80,
+          "mode": "QUICK",
+          "active": false,
+          "last_pf": 9.688,
+          "last_wr": 0.392,
+          "last_exp": 0.0748,
+          "trades_total": 190,
+          "trades_live": 1
+        },
+        "ADA-USD": {
+          "threshold": 75,
+          "mode": "QUICK",
+          "active": false
+        },
+        "AVAX-USD": {
+          "threshold": 75,
+          "mode": "QUICK",
+          "active": false
+        },
+        "LINK-USD": {
+          "threshold": 75,
+          "mode": "QUICK",
+          "active": false
+        },
+        "DOT-USD": {
+          "threshold": 75,
+          "mode": "QUICK",
+          "active": false
+        }
+      },
+      "frozen": true,
+      "frozen_reason": "Auditor\u00eda 2026-04-14 \u2014 Crypto no tiene estrategia propia, usa scorer de equity incorrectamente. Congelado hasta implementar estrategia dedicada."
+    },
+    "usa": {
+      "scorer": "equity",
+      "default_threshold": 80,
+      "default_mode": "dynamic",
+      "max_hold_hours": 48,
+      "symbols": {
+        "AAPL": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true,
+          "last_pf": 1.07,
+          "last_wr": 0.413,
+          "last_exp": 0.0003,
+          "trades_total": 46,
+          "trades_live": 0
+        },
+        "NVDA": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true,
+          "last_pf": 1.744,
+          "last_wr": 0.528,
+          "last_exp": 0.0053,
+          "trades_total": 53,
+          "trades_live": 0
+        },
+        "MSFT": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "TSLA": {
+          "threshold": 75,
+          "mode": "dynamic",
+          "active": true
+        },
+        "AMZN": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "GOOGL": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "META": {
+          "threshold": 78,
+          "mode": "dynamic",
+          "active": true
+        },
+        "AMD": {
+          "threshold": 75,
+          "mode": "dynamic",
+          "active": true
+        },
+        "INTC": {
+          "threshold": 78,
+          "mode": "dynamic",
+          "active": true
+        },
+        "NFLX": {
+          "threshold": 75,
+          "mode": "dynamic",
+          "active": true
+        },
+        "CRM": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "UBER": {
+          "threshold": 78,
+          "mode": "dynamic",
+          "active": true
+        },
+        "JPM": {
+          "threshold": 78,
+          "mode": "dynamic",
+          "active": true
+        },
+        "GS": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": false,
+          "last_pf": 0.03,
+          "last_wr": 0.459,
+          "last_exp": -0.2205,
+          "trades_total": 63,
+          "trades_live": 1
+        },
+        "BAC": {
+          "threshold": 78,
+          "mode": "dynamic",
+          "active": true
+        },
+        "V": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "MA": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "BRK-B": {
+          "threshold": 80,
+          "mode": "dynamic",
+          "active": true
+        },
+        "XOM": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": false,
+          "last_pf": 0.06,
+          "last_wr": 0.409,
+          "last_exp": -0.0663,
+          "trades_total": 49,
+          "trades_live": 1
+        },
+        "CVX": {
+          "threshold": 72,
+          "mode": "SWING",
+          "active": true
+        },
+        "JNJ": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        },
+        "PFE": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "WMT": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        },
+        "KO": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        },
+        "DIS": {
+          "threshold": 75,
+          "mode": "dynamic",
+          "active": true
+        },
+        "SPY": {
+          "threshold": 83,
+          "mode": "SWING",
+          "active": true
+        },
+        "QQQ": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        },
+        "DIA": {
+          "threshold": 83,
+          "mode": "SWING",
+          "active": true
+        },
+        "ACWI": {
+          "threshold": 83,
+          "mode": "SWING",
+          "active": true
+        },
+        "VT": {
+          "threshold": 83,
+          "mode": "SWING",
+          "active": true
+        },
+        "EEM": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        },
+        "EFA": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        }
+      }
+    },
+    "asia": {
+      "scorer": "equity",
+      "default_threshold": 78,
+      "default_mode": "SWING",
+      "max_hold_hours": 48,
+      "symbols": {
+        "7203.T": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "9984.T": {
+          "threshold": 75,
+          "mode": "SWING",
+          "active": true
+        },
+        "6758.T": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "9432.T": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "9983.T": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "2330.TW": {
+          "threshold": 75,
+          "mode": "SWING",
+          "active": true
+        },
+        "0700.HK": {
+          "threshold": 75,
+          "mode": "SWING",
+          "active": true
+        },
+        "1299.HK": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "1810.HK": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "D05.SI": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "005930.KS": {
+          "threshold": 75,
+          "mode": "SWING",
+          "active": true
+        }
+      }
+    },
+    "europe": {
+      "scorer": "equity",
+      "default_threshold": 78,
+      "default_mode": "SWING",
+      "max_hold_hours": 48,
+      "symbols": {
+        "VOW3.DE": {
+          "threshold": 75,
+          "mode": "SWING",
+          "active": true
+        },
+        "SIE.DE": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "SAP.DE": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "ASML.AS": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "HSBA.L": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "BP.L": {
+          "threshold": 72,
+          "mode": "SWING",
+          "active": true
+        },
+        "MC.PA": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "NESN.SW": {
+          "threshold": 80,
+          "mode": "SWING",
+          "active": true
+        },
+        "NOVO-B.CO": {
+          "threshold": 78,
+          "mode": "SWING",
+          "active": true
+        },
+        "SAN.MC": {
+          "threshold": 75,
+          "mode": "SWING",
+          "active": true
+        }
+      }
+    },
+    "forex": {
+      "scorer": "forex",
+      "default_threshold": 45,
+      "default_mode": "mean_reversion",
+      "max_hold_hours": 8,
+      "symbols": {
+        "EURUSD=X": {
+          "threshold": 45,
+          "mode": "mean_reversion",
+          "active": true
+        },
+        "GBPUSD=X": {
+          "threshold": 48,
+          "mode": "mean_reversion",
+          "active": true
+        },
+        "USDJPY=X": {
+          "threshold": 45,
+          "mode": "mean_reversion",
+          "active": true
+        },
+        "AUDUSD=X": {
+          "threshold": 45,
+          "mode": "mean_reversion",
+          "active": true
+        }
+      }
+    }
+  }
+}
