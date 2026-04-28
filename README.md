@@ -311,13 +311,6 @@ MIT License — See LICENSE file for details.
 - **Discussions:** [GitHub Discussions](https://github.com/YOUR_USERNAME/stoa-trading-24/discussions)
 - **Email:** *(configure in your fork)*
 
-## 🔗 Related Projects
-
-- **[STOA_TRADING](../STOA_TRADING/)** — v1 Agent (single-symbol, Opus)
-- **[Claude AI](../Claude/)** — Alpha Vantage research agent
-- **[Informe_web](../Informe_web/)** — PDF report generator
-- **[MCP_INTEGRACIONES](../MCP_INTEGRACIONES/)** — Shared integrations
-
 ## 📚 Additional Resources
 
 - **System Guide:** [GUIA_SISTEMA.md](./GUIA_SISTEMA.md) (Spanish)
